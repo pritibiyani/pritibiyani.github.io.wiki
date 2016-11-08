@@ -1,6 +1,6 @@
 Following items need to be worked upon to improve the blog: 
 
-- []Get rid of external JS 
+- [x] Get rid of external JS 
 - [] Show tweet count
 - [] Make share toolbar more appealing 
 - [] Start using bootstrap instead of builtin CSS bundled. 
